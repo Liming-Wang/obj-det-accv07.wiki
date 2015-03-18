@@ -1,7 +1,3 @@
-#Behind the source code
-
-***
-
 #Object Definition
 
 How an object is visually defined leads to how it is perceived. If objects were defined by colors, then simple color matching will suffice. Unfortunately, in real world, object recognition is much more complicated.
